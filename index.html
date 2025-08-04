@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Commerce Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    E-Commerce Website
+  </header>
+
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="Search products.">
+    <button onclick="searchProducts()">Search</button>
+    <div class="cart-container">
+      <button id="cart-btn" onclick="viewCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </div>
+
+  <div class="product-list">
+    <div class="product">
+      <img src="laptop.jpg" alt="Product 1">
+      <h2>HP Pavilion x360 14-inch Touchscreen Laptop - Intel Core i5, 16GB RAM, 512GB SSD</h2>
+      <p>₹62,499</p>
+      <p>Versatile and powerful — work, play, and create on a sleek touchscreen with performance that moves with you.</p>
+      <button onclick="addToCart('HP Pavilion x360', 62499)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="headphones.jpg" alt="Product 2">
+      <h2>boAt Nirvana 751 ANC Wireless Headphones with 65H Playtime</h2>
+      <p>₹3,499</p>
+      <p>Dive into immersive sound with active noise cancellation and marathon battery life for all-day music bliss.</p>
+      <button onclick="addToCart('boAt Nirvana Headphones', 3499)">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeCart()">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: ₹<span id="total-price">0</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
